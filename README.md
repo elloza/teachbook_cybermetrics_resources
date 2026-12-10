@@ -12,12 +12,12 @@
   Universidad de Salamanca · Curso 2026–2027
 </p>
 
----
 
-En estas prácticas aprenderás a formular una pregunta sobre datos de la Web,
-extraer y limpiar registros, construir grafos con **NetworkX** y comunicar
-resultados con **Gephi**.
+---
 
 ## Cuadernos de clase
 
-Aquí encontrarás los cuadernos de clase de cada sesión práctica.
+| Cuaderno | Español | English |
+| --- | --- | --- |
+| Laboratorio 1 · De FootballSquads a una tabla | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/02_http_y_crawling.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/02_http_y_crawling.ipynb) |
+| Laboratorio 2 · Contenido dinámico y agentes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/03_scraping_y_cache.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/03_scraping_y_cache.ipynb) |
