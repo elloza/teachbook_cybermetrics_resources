@@ -12,13 +12,15 @@
   Universidad de Salamanca · Curso 2026–2027
 </p>
 
+## Tema 2. Adquisición y preparación de datos en la Web
 
----
-
-## Cuadernos de clase
-
-| Cuaderno | Español | English |
+| Laboratorio | Google Colab · Español | Google Colab · English |
 | --- | --- | --- |
-| Laboratorio 1 · De FootballSquads a una tabla | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/02_http_y_crawling.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/02_http_y_crawling.ipynb) |
-| Laboratorio 2 · Contenido dinámico y agentes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/03_scraping_y_cache.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/03_scraping_y_cache.ipynb) |
-| Tema 3 · De las plantillas a dos grafos | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/04_limpieza_y_enriquecimiento.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/04_limpieza_y_enriquecimiento.ipynb) |
+| [Laboratorio 1 · De FootballSquads a una tabla](https://elloza.com/teachbook_cybermetrics/es/tema2/laboratorio_s2.html) | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/02_http_y_crawling.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/02_http_y_crawling.ipynb) |
+| [Laboratorio 2 · Contenido dinámico y agentes](https://elloza.com/teachbook_cybermetrics/es/tema2/laboratorio_s3.html) | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/03_scraping_y_cache.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/03_scraping_y_cache.ipynb) |
+
+## Tema 3. Fundamentos e indicadores de redes
+
+| Laboratorio | Google Colab · Español | Google Colab · English |
+| --- | --- | --- |
+| [Laboratorio 1 · De las plantillas a dos grafos](https://elloza.com/teachbook_cybermetrics/es/tema3/laboratorio_s4.html) | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/04_limpieza_y_enriquecimiento.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/04_limpieza_y_enriquecimiento.ipynb) |
