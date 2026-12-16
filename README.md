@@ -25,3 +25,9 @@
 | --- | --- | --- |
 | [Laboratorio 1 · De las plantillas a dos grafos](https://elloza.com/teachbook_cybermetrics/es/tema3/laboratorio_s4.html) | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/04_limpieza_y_enriquecimiento.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/04_limpieza_y_enriquecimiento.ipynb) |
 | [Laboratorio 2 · Centralidad de jugadores y clubes](https://elloza.com/teachbook_cybermetrics/es/tema3/laboratorio.html) | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/05_modelado_de_redes.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/05_modelado_de_redes.ipynb) |
+
+## Tema 4. Análisis estructural de grafos
+
+| Laboratorio | Google Colab · Español | Google Colab · English |
+| --- | --- | --- |
+| Laboratorio 1 · Comunidades de jugadores y clubes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/06_centralidades.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/06_centralidades.ipynb) |
