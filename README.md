@@ -30,4 +30,4 @@
 
 | Laboratorio | Google Colab · Español | Google Colab · English |
 | --- | --- | --- |
-| Laboratorio 1 · Comunidades de jugadores y clubes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/06_centralidades.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/06_centralidades.ipynb) |
+| Laboratorio 1 · Comunidades en el mercado de fichajes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/06_centralidades.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/06_centralidades.ipynb) |
