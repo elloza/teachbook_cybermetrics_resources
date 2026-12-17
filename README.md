@@ -31,3 +31,4 @@
 | Laboratorio | Google Colab · Español | Google Colab · English |
 | --- | --- | --- |
 | Laboratorio 1 · Comunidades en el mercado de fichajes | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/06_comunidades.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/06_comunidades.ipynb) |
+| Laboratorio 2 · ¿Es el fútbol un mundo pequeño? | [Abrir en Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/es/07_regularidades.ipynb) | [Open in Colab](https://colab.research.google.com/github/elloza/teachbook_cybermetrics_resources/blob/main/notebooks/en/07_regularidades.ipynb) |
